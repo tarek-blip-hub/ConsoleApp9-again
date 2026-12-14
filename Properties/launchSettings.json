@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ConsoleApp9 again": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
